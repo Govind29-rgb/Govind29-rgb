@@ -100,45 +100,6 @@ Every figure here comes from my own work, not a self-rating.
 
 <img src="https://raw.githubusercontent.com/Govind29-rgb/Govind29-rgb/main/leetcode.svg" alt="LeetCode: about 27 percent easy, 60 percent medium, 13 percent hard. C++ 700 plus, SQL 30, Python 5. Strongest topics: dynamic programming, hash tables, math, greedy, union-find, divide and conquer." width="100%" />
 
---- | --- | --- |
-| ViT I built from scratch | `█` | 0.5% |
-| CNN | `████████████████████` | 7% |
-
-> 14x smaller accuracy loss than CNNs after quantization, which is what makes edge deployment viable.
-
-**My benchmark task: tests passed** (out of 620)
-
-| Agent | Tests passed | |
-| --- | --- | --- |
-| Does nothing | `████` | 113 |
-| Re-runs the shipped pipeline | `████` | 119 |
-| Full repair | `████████████████████` | 620 |
-
-> Shortcut agents pass under 20% of the tests and earn no credit. Only a real repair does.
-
-**LeetCode: solved by language**
-
-| Language | Problems | |
-| --- | --- | --- |
-| C++ | `████████████████████` | 700+ |
-| SQL (MySQL) | `█` | 30 |
-| Python | `▏` | 5 |
-
-> C++ is my primary language, backed by a Knight rating.
-
-**LeetCode: strongest topics**
-
-| Topic | Problems | |
-| --- | --- | --- |
-| Dynamic programming | `████████████████████` | 150+ |
-| Hash tables | `████████████████████` | 150 |
-| Math | `████████████████░░░░` | 120+ |
-| Greedy | `██████████░░░░░░░░░░` | 75+ |
-| Union-Find | `████░░░░░░░░░░░░░░░░` | 25+ |
-| Divide and conquer | `███░░░░░░░░░░░░░░░░░` | 20+ |
-
-> Over 70% of what I solve is Medium or Hard, led by dynamic programming.
-
 <img src="https://raw.githubusercontent.com/Govind29-rgb/Govind29-rgb/main/divider.svg" alt="" width="100%" />
 
 ## 🔧 Fine-tuning techniques
