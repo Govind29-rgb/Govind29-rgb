@@ -83,7 +83,7 @@ Built a ViT from scratch (89% accuracy, 0.5% loss after quantization against 7% 
 
 | Project | What it shows | Stack |
 | --- | --- | --- |
-| 👁️ [**ViT vs CNN**](https://github.com/Govind29-rgb/Analysis-between-the-performance-of-transformer-and-cnn) | A Vision Transformer against a CNN on 5K+ images (100% vs 93% accuracy), with attention maps. Presented to 100+ engineers. | PyTorch |
+| 👁️ [**ViT vs CNN**](https://github.com/Govind29-rgb/Analysis-between-the-performance-of-transformer-and-cnn) | A Vision Transformer against a CNN on 5K+ images (100% vs 94% accuracy), with attention maps. Presented to 100+ engineers. | PyTorch |
 | 📱 **Quantized ViT for edge** | ViT built from scratch (89% accuracy), 0.5% accuracy loss after quantization against 7% for CNNs. | PyTorch, Grad-CAM |
 | 🎥 **Real-time proctoring** | Air-gapped assessment proctoring at 30+ FPS and under 15 ms latency. | OpenCV, YOLOv8 |
 | 📚 [**RAG for Research Papers**](https://github.com/Govind29-rgb/Rag_for_research_papers) | Retrieval pipeline for question answering over research papers. | Python, RAG |
