@@ -198,16 +198,6 @@ Exploring the main ways to adapt large models.
 
 ---
 
-## 📈 GitHub stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Govind29-rgb&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Govind's GitHub stats" />
-
-</div>
-
----
-
 ## 🐍 Contribution snake
 
 <div align="center">
