@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-label="Two charts. Accuracy lost after quantization: ViT 0.5 percent, CNN 7 percent. Benchmark tests passed out of 620: does nothing 113, re-runs pipeline 119, full repair 620.">
+<style>
+.bar{transform-box:fill-box;transform-origin:left center;animation:grow 1.1s cubic-bezier(.2,.8,.2,1) both}
+.d2{animation-delay:.15s}.d3{animation-delay:.3s}.d4{animation-delay:.45s}.d5{animation-delay:.6s}.d6{animation-delay:.75s}
+@keyframes grow{from{transform:scaleX(0)}}
+.seg{animation:fade 1s ease-out both}
+@keyframes fade{from{opacity:0}}
+@media (prefers-reduced-motion: reduce){.bar,.seg{animation:none}}
+</style>
+<rect x="0" y="0" width="488" height="300" rx="16" fill="#0f1730" stroke="#3fb98f" stroke-opacity=".7" stroke-width="1.5"/>
+<rect x="0" y="0" width="6" height="300" rx="3" fill="#3fb98f"/>
+<text font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" x="28" y="36" font-size="18" font-weight="700" fill="#ffffff">Quantization: accuracy lost</text>
+<text font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" x="28" y="58" font-size="13" fill="#8a9bb5">Lower is better</text>
+<text font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" x="28" y="100" font-size="14.5" fill="#d0d9e6">ViT built from scratch</text>
+<text font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" x="460" y="100" font-size="14.5" font-weight="700" text-anchor="end" fill="#3fb98f">0.5%</text>
+<rect x="28" y="109" width="432" height="12" rx="6" fill="#1f2840"/>
+<rect class="bar d1" x="28" y="109" width="30.9" height="12" rx="6" fill="#3fb98f"/>
+<text font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" x="28" y="160" font-size="14.5" fill="#d0d9e6">CNN</text>
+<text font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" x="460" y="160" font-size="14.5" font-weight="700" text-anchor="end" fill="#6e7b91">7%</text>
+<rect x="28" y="169" width="432" height="12" rx="6" fill="#1f2840"/>
+<rect class="bar d2" x="28" y="169" width="432.0" height="12" rx="6" fill="#6e7b91"/>
+<text font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" x="28" y="252" font-size="34" font-weight="800" fill="#7ee2b8">14x</text>
+<text font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" x="92" y="244" font-size="13.5" fill="#c4d0e2">smaller accuracy loss than CNNs,</text>
+<text font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" x="92" y="263" font-size="13.5" fill="#c4d0e2">which is what makes edge deployment viable</text>
+<rect x="512" y="0" width="488" height="300" rx="16" fill="#0f1730" stroke="#8250df" stroke-opacity=".7" stroke-width="1.5"/>
+<rect x="512" y="0" width="6" height="300" rx="3" fill="#8250df"/>
+<text font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" x="540" y="36" font-size="18" font-weight="700" fill="#ffffff">My benchmark task: tests passed</text>
+<text font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" x="540" y="58" font-size="13" fill="#8a9bb5">Out of 620 tests</text>
+<text font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" x="540" y="100" font-size="14.5" fill="#d0d9e6">Does nothing</text>
+<text font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" x="972" y="100" font-size="14.5" font-weight="700" text-anchor="end" fill="#6e7b91">113</text>
+<rect x="540" y="109" width="432" height="12" rx="6" fill="#1f2840"/>
+<rect class="bar d1" x="540" y="109" width="78.7" height="12" rx="6" fill="#6e7b91"/>
+<text font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" x="540" y="150" font-size="14.5" fill="#d0d9e6">Re-runs the shipped pipeline</text>
+<text font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" x="972" y="150" font-size="14.5" font-weight="700" text-anchor="end" fill="#6e7b91">119</text>
+<rect x="540" y="159" width="432" height="12" rx="6" fill="#1f2840"/>
+<rect class="bar d2" x="540" y="159" width="82.9" height="12" rx="6" fill="#6e7b91"/>
+<text font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" x="540" y="200" font-size="14.5" fill="#d0d9e6">Full repair</text>
+<text font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" x="972" y="200" font-size="14.5" font-weight="700" text-anchor="end" fill="#8250df">620</text>
+<rect x="540" y="209" width="432" height="12" rx="6" fill="#1f2840"/>
+<rect class="bar d3" x="540" y="209" width="432.0" height="12" rx="6" fill="#8250df"/>
+<text font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" x="540" y="254" font-size="13.5" fill="#c4d0e2">Shortcut agents pass <tspan font-weight="800" fill="#d2a8ff">under 20%</tspan> of the tests and earn</text>
+<text font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" x="540" y="273" font-size="13.5" fill="#c4d0e2">no credit. Only a real repair does.</text>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="210" viewBox="0 0 1000 210" role="img" aria-label="Focus areas: agentic AI, AI agent security, agent evaluation, benchmarks.">
+<defs><style>
+.card{animation:rise .7s ease-out both}.c1{animation-delay:.1s}.c2{animation-delay:.2s}.c3{animation-delay:.3s}
+@keyframes rise{from{opacity:0}}
+@media (prefers-reduced-motion: reduce){.card{animation:none}}
+</style></defs>
+<g transform="translate(0 0)"><g class="card c0">
+<rect x="1" y="1" width="234" height="208" rx="16" fill="#0f1730" stroke="#4493f8" stroke-width="2"/>
+<rect x="1" y="1" width="234" height="8" rx="4" fill="#4493f8"/>
+<circle cx="118" cy="62" r="30" fill="#4493f8" fill-opacity="0.2"/>
+<g stroke="#79c0ff" stroke-width="2.5" fill="none" stroke-linecap="round"><line x1="118" y1="62" x2="102" y2="48"/><line x1="118" y1="62" x2="136" y2="50"/><line x1="118" y1="62" x2="120" y2="82"/></g>
+<circle cx="118" cy="62" r="7" fill="#79c0ff"/><circle cx="102" cy="48" r="4.5" fill="#d2a8ff"/><circle cx="136" cy="50" r="4.5" fill="#3fb98f"/><circle cx="120" cy="82" r="4.5" fill="#e3a03b"/>
+<text font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" x="118" y="124" text-anchor="middle" font-size="19" font-weight="700" fill="#ffffff">Agentic AI</text>
+<text font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" x="118" y="152" text-anchor="middle" font-size="13.5" fill="#9fb0c8">Tool-calling agents,</text>
+<text font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" x="118" y="171" text-anchor="middle" font-size="13.5" fill="#9fb0c8">multi-step workflows, RAG</text>
+</g></g>
+<g transform="translate(255 0)"><g class="card c1">
+<rect x="1" y="1" width="234" height="208" rx="16" fill="#2a1118" stroke="#ff7b72" stroke-width="2"/>
+<rect x="1" y="1" width="234" height="8" rx="4" fill="#ff7b72"/>
+<circle cx="118" cy="62" r="30" fill="#ff7b72" fill-opacity="0.2"/>
+<path d="M118 44 L134 50 V63 C134 73 127 79 118 83 C109 79 102 73 102 63 V50 Z" fill="#ff7b72" fill-opacity="0.3" stroke="#ff7b72" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M110 63 l6 6 l10 -12" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" x="118" y="124" text-anchor="middle" font-size="19" font-weight="700" fill="#ffffff">AI agent security</text>
+<text font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" x="118" y="152" text-anchor="middle" font-size="13.5" fill="#c9a3a0">Prompt injection, tool</text>
+<text font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" x="118" y="171" text-anchor="middle" font-size="13.5" fill="#c9a3a0">misuse, PII leakage</text>
+</g></g>
+<g transform="translate(510 0)"><g class="card c2">
+<rect x="1" y="1" width="234" height="208" rx="16" fill="#1c1433" stroke="#8250df" stroke-width="2"/>
+<rect x="1" y="1" width="234" height="8" rx="4" fill="#8250df"/>
+<circle cx="118" cy="62" r="30" fill="#8250df" fill-opacity="0.2"/>
+<circle cx="114" cy="58" r="12" fill="none" stroke="#d2a8ff" stroke-width="3"/>
+<line x1="123" y1="67" x2="134" y2="78" stroke="#d2a8ff" stroke-width="4" stroke-linecap="round"/>
+<path d="M108 58 l4 4 l7 -8" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" x="118" y="124" text-anchor="middle" font-size="19" font-weight="700" fill="#ffffff">Agent evaluation</text>
+<text font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" x="118" y="152" text-anchor="middle" font-size="13.5" fill="#b3a5cf">Evals, fault injection,</text>
+<text font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" x="118" y="171" text-anchor="middle" font-size="13.5" fill="#b3a5cf">mutation testing</text>
+</g></g>
+<g transform="translate(765 0)"><g class="card c3">
+<rect x="1" y="1" width="234" height="208" rx="16" fill="#0e2620" stroke="#3fb98f" stroke-width="2"/>
+<rect x="1" y="1" width="234" height="8" rx="4" fill="#3fb98f"/>
+<circle cx="118" cy="62" r="30" fill="#3fb98f" fill-opacity="0.2"/>
+<rect x="101" y="64" width="11" height="16" rx="2" fill="#7ee2b8"/><rect x="115" y="52" width="11" height="28" rx="2" fill="#3fb98f"/><rect x="129" y="40" width="11" height="40" rx="2" fill="#e3a03b"/>
+<text font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" x="118" y="124" text-anchor="middle" font-size="19" font-weight="700" fill="#ffffff">Benchmarks</text>
+<text font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" x="118" y="152" text-anchor="middle" font-size="13.5" fill="#9cc8b8">STEM tasks for</text>
+<text font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" x="118" y="171" text-anchor="middle" font-size="13.5" fill="#9cc8b8">Terminal-Bench-Science</text>
+</g></g>
+</svg>

@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0969da,100:8250df&height=210&section=header&text=Govind%20Parthasarathy&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Agentic%20AI%20%C2%B7%20AI%20Security%20%C2%B7%20Evaluation%20%C2%B7%20Terminal-Bench-Science&descAlignY=60&descSize=16" alt="Govind Parthasarathy banner" />
+<img src="https://raw.githubusercontent.com/Govind29-rgb/Govind29-rgb/main/hero.svg" alt="Govind Parthasarathy. Agentic AI, AI agent security, evaluation and benchmarks." width="100%" />
 
 <a href="https://github.com/Govind29-rgb">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1200&color=4493F8&center=true&vCenter=true&width=760&height=50&lines=I+build+and+evaluate+agentic+AI+systems;I+test+AI+agents+for+prompt+injection+and+tool+misuse;I+author+benchmarks+for+Terminal-Bench-Science;C%2B%2B+competitive+programmer+%7C+LeetCode+Knight" alt="Typing animation" />
@@ -26,7 +26,7 @@
 
 </div>
 
----
+<img src="https://raw.githubusercontent.com/Govind29-rgb/Govind29-rgb/main/divider.svg" alt="" width="100%" />
 
 ## 🚀 About Me
 
@@ -39,17 +39,15 @@ I build and evaluate **LLM-based agents and agentic workflows**, with a focus on
 | 🎓 **Education** | B.Tech CS (MAC), Netaji Subhas University of Technology, Class of 2027 · **CGPA 8.35 / 10** |
 | 🧩 **Problem solving** | [LeetCode Knight](https://leetcode.com/u/govind_p29/), 700+ problems solved, almost all in C++ |
 
----
+<img src="https://raw.githubusercontent.com/Govind29-rgb/Govind29-rgb/main/divider.svg" alt="" width="100%" />
 
 ## 🎯 What I work on
 
-- **Agentic AI:** tool-calling agents and multi-step workflows
-- **AI agent security:** prompt injection, tool misuse, PII leakage and agents that fail safely
-- **Agent evaluation:** evals, fault injection and benchmark design
-- **RAG and LLMs:** retrieval pipelines and fine-tuning techniques
-- **Beyond agents:** Vision Transformers, quantization and computer vision
+<img src="https://raw.githubusercontent.com/Govind29-rgb/Govind29-rgb/main/focus.svg" alt="Focus areas: agentic AI, AI agent security, agent evaluation and benchmarks" width="100%" />
 
----
+Also: **RAG and LLMs** (retrieval pipelines, fine-tuning techniques) and **vision** (Vision Transformers, quantization, computer vision).
+
+<img src="https://raw.githubusercontent.com/Govind29-rgb/Govind29-rgb/main/divider.svg" alt="" width="100%" />
 
 ## 💼 Experience
 
@@ -68,7 +66,7 @@ Task creator for [Terminal-Bench-Science](https://github.com/harbor-framework/te
 ### 👁️ Vision and deep learning
 Built a ViT from scratch (89% accuracy, 0.5% loss after quantization against 7% for CNNs), trained ResNet50 and VGG16 on 50K+ images (95%), and built a YOLOv8 proctoring system running at 30+ FPS in under 15 ms.
 
----
+<img src="https://raw.githubusercontent.com/Govind29-rgb/Govind29-rgb/main/divider.svg" alt="" width="100%" />
 
 ## 📌 Featured projects: agentic AI and security
 
@@ -90,16 +88,19 @@ Built a ViT from scratch (89% accuracy, 0.5% loss after quantization against 7% 
 
 Also in the Terminal-Bench family: [Terminal_bench_expense_tracker](https://github.com/Govind29-rgb/Terminal_bench_expense_tracker).
 
----
+<img src="https://raw.githubusercontent.com/Govind29-rgb/Govind29-rgb/main/divider.svg" alt="" width="100%" />
 
 ## 📊 Evidence in numbers
 
 Every figure here comes from my own work, not a self-rating.
 
-**Quantization: accuracy lost** (lower is better)
+<img src="https://raw.githubusercontent.com/Govind29-rgb/Govind29-rgb/main/charts.svg" alt="Accuracy lost after quantization: ViT 0.5 percent against 7 percent for CNN. Benchmark tests passed out of 620: does nothing 113, re-runs pipeline 119, full repair 620." width="100%" />
 
-| Model | Accuracy lost | |
-| --- | --- | --- |
+<br/>
+
+<img src="https://raw.githubusercontent.com/Govind29-rgb/Govind29-rgb/main/leetcode.svg" alt="LeetCode: about 27 percent easy, 60 percent medium, 13 percent hard. C++ 700 plus, SQL 30, Python 5. Strongest topics: dynamic programming, hash tables, math, greedy, union-find, divide and conquer." width="100%" />
+
+--- | --- | --- |
 | ViT I built from scratch | `█` | 0.5% |
 | CNN | `████████████████████` | 7% |
 
@@ -138,7 +139,7 @@ Every figure here comes from my own work, not a self-rating.
 
 > Over 70% of what I solve is Medium or Hard, led by dynamic programming.
 
----
+<img src="https://raw.githubusercontent.com/Govind29-rgb/Govind29-rgb/main/divider.svg" alt="" width="100%" />
 
 ## 🔧 Fine-tuning techniques
 
@@ -157,7 +158,7 @@ Exploring the main ways to adapt large models.
 
 **Fine-tuning or RAG?** Use RAG when knowledge changes or answers need sources. Fine-tune for behavior, format, tone and tool use. Many systems combine both.
 
----
+<img src="https://raw.githubusercontent.com/Govind29-rgb/Govind29-rgb/main/divider.svg" alt="" width="100%" />
 
 ## 🧪 How I build benchmark tasks
 
@@ -168,14 +169,14 @@ Exploring the main ways to adapt large models.
 5. **Remove hints mechanically.** Check every docstring formula against the instruction.
 6. **Measure baselines, then run strong models.** An agent that does nothing, or only re-runs the pipeline, must earn no credit.
 
----
+<img src="https://raw.githubusercontent.com/Govind29-rgb/Govind29-rgb/main/divider.svg" alt="" width="100%" />
 
 ## 🏆 Achievements
 
 - 🎤 **Invited speaker, Intern Rendezvous 2.0** (June 2026): presented the ViT vs CNN analysis to 100+ engineers.
 - 🧩 **LeetCode Knight** (peak rating 1852): 700+ problems solved in C++. [Profile](https://leetcode.com/u/govind_p29/)
 
----
+<img src="https://raw.githubusercontent.com/Govind29-rgb/Govind29-rgb/main/divider.svg" alt="" width="100%" />
 
 ## 🧰 Skills
 
@@ -196,7 +197,7 @@ Exploring the main ways to adapt large models.
   <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV" />
 </p>
 
----
+<img src="https://raw.githubusercontent.com/Govind29-rgb/Govind29-rgb/main/divider.svg" alt="" width="100%" />
 
 ## 🐍 Contribution snake
 
@@ -210,7 +211,7 @@ Exploring the main ways to adapt large models.
 
 </div>
 
----
+<img src="https://raw.githubusercontent.com/Govind29-rgb/Govind29-rgb/main/divider.svg" alt="" width="100%" />
 
 <div align="center">
 
