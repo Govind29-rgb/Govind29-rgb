@@ -64,7 +64,7 @@ Exploring how large models are adapted, including full fine-tuning, LoRA, QLoRA,
 Task creator for [Terminal-Bench-Science](https://github.com/harbor-framework/terminal-bench-science): co-authored a physics task for AI agents with 31 planted defects, a 620-test verifier and an anti-reward-hacking sandbox ([PR #2068](https://github.com/harbor-framework/terminal-bench-science/pull/2068)). Delivered 4 paid STEM evaluation tasks to a client.
 
 ### 👁️ Vision and deep learning
-Built a ViT from scratch (89% accuracy, 0.5% loss after quantization against 7% for CNNs), trained ResNet50 and VGG16 on 50K+ images (95%), and built a YOLOv8 proctoring system running at 30+ FPS in under 15 ms.
+Built a ViT from scratch (97.57% accuracy on the MNIST test set), trained ResNet50 and VGG16 on 50K+ images (95%), and built a YOLOv8 proctoring system running at 30+ FPS in under 15 ms.
 
 <img src="https://raw.githubusercontent.com/Govind29-rgb/Govind29-rgb/main/divider.svg" alt="" width="100%" />
 
@@ -81,8 +81,8 @@ Built a ViT from scratch (89% accuracy, 0.5% loss after quantization against 7% 
 
 | Project | What it shows | Stack |
 | --- | --- | --- |
-| 👁️ [**ViT vs CNN**](https://github.com/Govind29-rgb/Analysis-between-the-performance-of-transformer-and-cnn) | A Vision Transformer against a CNN on 5K+ images (100% vs 94% accuracy), with attention maps. Presented to 100+ engineers. | PyTorch |
-| 📱 **Quantized ViT for edge** | ViT built from scratch (89% accuracy), 0.5% accuracy loss after quantization against 7% for CNNs. | PyTorch, Grad-CAM |
+| 👁️ [**ViT vs CNN**](https://github.com/Govind29-rgb/Analysis-between-the-performance-of-transformer-and-cnn) | A Vision Transformer against a CNN on 5K+ images (100% vs 94% accuracy). Presented to 100+ engineers. | PyTorch |
+| 📱 **Quantized ViT for edge** | ViT built from scratch, with 0.5% accuracy loss after quantization against 7% for CNNs. | PyTorch, Grad-CAM |
 | 🎥 **Real-time proctoring** | Air-gapped assessment proctoring at 30+ FPS and under 15 ms latency. | OpenCV, YOLOv8 |
 | 📚 [**RAG for Research Papers**](https://github.com/Govind29-rgb/Rag_for_research_papers) | Retrieval pipeline for question answering over research papers. | Python, RAG |
 
